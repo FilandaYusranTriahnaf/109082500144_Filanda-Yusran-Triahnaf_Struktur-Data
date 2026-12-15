@@ -1,11 +1,11 @@
-# <h1 align="center">Laporan Praktikum Modul 11 - Struktur Data</h1>
+# <h1 align="center">Laporan Praktikum Modul 13 - Struktur Data</h1>
 <p align="center">Filanda Yusran Triahnaf - 109082500144</p>
 
 ## Dasar Teori
 ### A. Multi Linked List
 Multi Linked List (MLL) adalah struktur data list berkait yang terdiri atas beberapa list saling terhubung, biasanya dibedakan menjadi list induk (parent) dan list anak (child). Setiap elemen induk dapat memiliki list anak tersendiri, sehingga cocok untuk merepresentasikan data atau relasi satu-ke-banyak.
 
-## Guided Modul 11
+## Guided Modul 13
 
 ### 1. mll.h
 
