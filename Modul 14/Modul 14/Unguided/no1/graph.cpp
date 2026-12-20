@@ -1,0 +1,110 @@
+#include "graph.h"
+
+void CreateGraph(Graph &G) {
+    G.first = nullptr;
+}
+
+adrNode AllocateNode(infoGraph X) {
+    adrNode P = new ElmNode;
+    P->info = X;
+    P->visited = 0;
+    P->firstEdge = nullptr;
+    P->Next = nullptr;
+    return P;
+}
+
+adrEdge AllocateEdge(adrNode N) {
+    adrEdge E = new ElmEdge;
+    E->Node = N;
+    E->Next = nullptr;
+    return E;
+}
+
+adrNode FindNode(Graph G, infoGraph X) {
+    adrNode P = G.first;
+    while (P != nullptr) {
+        if (P->info == X) {
+            return P;
+        }
+        P = P->Next;
+    }
+    return nullptr;
+}
+
+void InsertNode(Graph &G, infoGraph X) {
+    if (FindNode(G, X) != nullptr) {
+        return; 
+    }
+
+    adrNode P = AllocateNode(X);
+    if (G.first == nullptr) {
+        G.first = P;
+    } else {
+        adrNode last = G.first;
+        while (last->Next != nullptr) {
+            last = last->Next;
+        }
+        last->Next = P;
+    }
+}
+
+static void AddDirectedEdge(adrNode origin, adrNode target) {
+    if (origin == nullptr || target == nullptr) {
+        return;
+    }
+
+    adrEdge curr = origin->firstEdge;
+    while (curr != nullptr) {
+        if (curr->Node == target) {
+            return;
+        }
+        curr = curr->Next;
+    }
+
+    adrEdge newEdge = AllocateEdge(target);
+    if (origin->firstEdge == nullptr) {
+        origin->firstEdge = newEdge;
+    } else {
+        curr = origin->firstEdge;
+        while (curr->Next != nullptr) {
+            curr = curr->Next;
+        }
+        curr->Next = newEdge;
+    }
+}
+
+void ConnectNode(adrNode N1, adrNode N2) {
+    if (N1 == nullptr || N2 == nullptr) {
+        return;
+    }
+    AddDirectedEdge(N1, N2);
+    if (N1 != N2) {
+        AddDirectedEdge(N2, N1);
+    }
+}
+
+void PrintInfoGraph(Graph G) {
+    adrNode P = G.first;
+    if (P == nullptr) {
+        cout << "Graph kosong." << endl;
+        return;
+    }
+
+    while (P != nullptr) {
+        cout << "Node " << P->info << " terhubung ke: ";
+        adrEdge E = P->firstEdge;
+        if (E == nullptr) {
+            cout << "(tidak ada)";
+        } else {
+            while (E != nullptr) {
+                cout << E->Node->info;
+                if (E->Next != nullptr) {
+                    cout << ", ";
+                }
+                E = E->Next;
+            }
+        }
+        cout << endl;
+        P = P->Next;
+    }
+}
