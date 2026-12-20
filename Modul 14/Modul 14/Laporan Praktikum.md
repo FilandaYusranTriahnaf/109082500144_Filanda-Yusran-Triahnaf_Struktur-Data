@@ -1139,7 +1139,7 @@ int main() {
 
 ### Output Unguided 3 :
 
-<img width="1920" height="1080" alt="no2" src="https://github.com/user-attachments/assets/f90e803c-78c8-4647-b166-905571ae7aa6" />
+
 <img width="1920" height="1080" alt="no3" src="https://github.com/user-attachments/assets/03e08747-7d27-401d-9aca-f8d159827f4d" />
 
 
