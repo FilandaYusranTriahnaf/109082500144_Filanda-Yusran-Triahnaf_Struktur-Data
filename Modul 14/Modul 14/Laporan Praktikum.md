@@ -612,6 +612,7 @@ int main() {
 ### Output Unguided 1 :
 
 
+<img width="1920" height="1080" alt="no1" src="https://github.com/user-attachments/assets/2fa6d678-084b-421a-9f64-b6c5a9e4ff6d" />
 
 
 
@@ -855,6 +856,8 @@ int main() {
 
 ### Output Unguided 2 :
 
+
+<img width="1920" height="1080" alt="no2" src="https://github.com/user-attachments/assets/72ae548c-bff9-4894-8ff1-39b8278f2618" />
 
 
 
@@ -1136,6 +1139,8 @@ int main() {
 
 ### Output Unguided 3 :
 
+<img width="1920" height="1080" alt="no2" src="https://github.com/user-attachments/assets/f90e803c-78c8-4647-b166-905571ae7aa6" />
+<img width="1920" height="1080" alt="no3" src="https://github.com/user-attachments/assets/03e08747-7d27-401d-9aca-f8d159827f4d" />
 
 
 
